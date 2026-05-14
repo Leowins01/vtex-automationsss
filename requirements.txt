@@ -1,0 +1,7 @@
+streamlit
+pandas
+requests
+openpyxl
+streamlit-authenticator
+beautifulsoup4
+pyyaml

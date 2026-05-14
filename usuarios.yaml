@@ -1,0 +1,15 @@
+cookie:
+  expiry_days: 0
+  key: vtex_secure_2026
+  name: vtex_auth_cookie
+credentials:
+  usernames:
+    leo.d.anderson@hotmail.com:
+      email: leo.d.anderson@hotmail.com
+      first_name: Leonardo
+      last_name: "Gon\xE7alves"
+      logged_in: false
+      password: $2b$12$0YiryeU3FhgUrEm/lQUkT.hH3eFWfNaUcIr4jOMjgyvh3OscCqbhC
+      password_hint: Nada
+      roles: null
+pre_authorized: null
